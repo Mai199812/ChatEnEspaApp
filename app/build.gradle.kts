@@ -69,7 +69,7 @@ dependencies {
     implementation("androidx.fragment:fragment-ktx:1.8.4")
     implementation("androidx.navigation:navigation-compose:2.8.3")
 
-    val composeBom = platform("androidx.compose.bom:2024.10.01")
+    val composeBom = platform("androidx.compose:compose-bom:2024.10.01")
     implementation(composeBom)
     androidTestImplementation(composeBom)
 
