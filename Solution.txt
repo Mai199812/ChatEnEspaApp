@@ -1,0 +1,4 @@
+  bash arg: -p
+  bash arg: com.nh.lmarenapro
+  bash arg: 1
+CANNOT LINK EXECUTABLE "app_process": cannot locate symbol "Xzs_Construct" referenced by "/system/lib64/libunwindstack.so"...
